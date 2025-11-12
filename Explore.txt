@@ -1,0 +1,18 @@
+ 
+ While inspecting three different websites YouTube, Airbnb, and Wikipedia I noticed 
+ several interesting details about how web pages are structured behind the 
+ scenes. On YouTube, I found that most of the visible content, like video titles and 
+ thumbnails, is dynamically generated using JavaScript. The page’s HTML is minimal
+ at first, and new elements load as I scroll, showing how lazy loading improve performance.
+
+    On Airbnb, I was intrigued by the use of well-organized **semantic HTML elements** 
+ like `<header>`, `<main>`, and `<section>`, which made the layout easy to follow.
+ Each image had detailed **alt text** for accessibility, and I also saw custom data
+ attributes (like `data-testid`) used for testing and interactivity. Finally, on 
+ Wikipedia, I found that its structure is much simpler and more traditional, with 
+ clean, static HTML and minimal JavaScript.
+ 
+   I also noticed developer comments in the code, reminding contributors to 
+ maintain consistent formatting. Exploring these sites helped me appreciate
+ how different platforms balance performance, and accessibility depending 
+ on their goals and audiences.

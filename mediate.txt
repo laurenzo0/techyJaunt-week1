@@ -1,0 +1,24 @@
+ I regularly use several websites and web applications such as YouTube, GitHub,
+ X (formerly Twitter), Figma, and Stack Overflow. Among these, **GitHub** stands
+ out as a particularly well-designed platform. From a user’s perspective, GitHub
+ is highly effective because of its well-developed interface, seamless collaboration 
+ features, and clear visual interfaces. It simplifies version control through 
+ Git integration, allowing users to track changes, manage branches, and 
+ contribute to open-source projects effortlessly. The dashboard design makes 
+ it easy to navigate repositories, issues, and pull requests, while its use of 
+ markdown, syntax highlighting, and clean text-style enhances readability and 
+ usability. GitHub’s combination of simplicity shows excellent user experience
+ design—balancing functionality and accessibility.
+
+ By the end of this cohort, I hope to build a polished, responsive web application
+ that reflects my growth as a frontend developer, ideally a personal project or 
+ portfolio that showcases my technical skills and design sensibility. I want it to 
+ be visually appealing, accessible, and user-friendly, with well-structured, maintainable code.
+
+ I’m most excited to learn about modern frontend frameworks like React, advanced styling 
+ techniques with CSS and Tailwind, and how to create dynamic, interactive interfaces that 
+ feel smooth and intuitive. I’m also eager to strengthen my understanding of responsive 
+ design and web performance optimization. However, I’m a bit nervous about mastering
+ complex JavaScript concepts and state management, as they can sometimes feel abstract
+ and challenging to debug. Still, I’m confident that consistent practice and hands-on
+ learning will help me overcome those challenges and build a solid foundation in frontend development.
